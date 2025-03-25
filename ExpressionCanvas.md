@@ -18,15 +18,26 @@ the camera wich renders the UI
 Renders elements above the normal camera
 
 steps to setup the camera mode
+
 `camera.setTarget(Vector3.Zero());`
+
 `camera.mode = Camera.ORTHOGRAPHIC_CAMERA;`
+
 `var aspectRatio = engine.getAspectRatio(camera);`
+
 `var orthoSize = 6; // Adjust this value as needed`
+
 `camera.orthoLeft = -orthoSize * aspectRatio;`
+
 `camera.orthoRight = orthoSize * aspectRatio;`
+
 `camera.orthoTop = orthoSize;`
+
 `camera.orthoBottom = -orthoSize;`
+
 `camera.attachControl(canvasRef.current, true);`
+
 attaches the camers to the babylon scene
 `scene.activeCameras = [camera, guiCamera];`
+
 allows both cameras to work at the same time 
