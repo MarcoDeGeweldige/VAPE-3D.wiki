@@ -41,3 +41,14 @@ attaches the camers to the babylon scene
 `scene.activeCameras = [camera, guiCamera];`
 
 allows both cameras to work at the same time 
+
+
+`const manager = new GUI3DManager(scene);`
+
+creates an manager object to handle 3d GUI
+
+
+`manager.utilityLayer?.setRenderCamera(camera);`
+
+sets the first camera to render the utility layer
+the utility layer always renders ontop of all other layers unless there is a layermask present
