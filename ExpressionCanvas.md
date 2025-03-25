@@ -52,3 +52,12 @@ creates an manager object to handle 3d GUI
 
 sets the first camera to render the utility layer
 the utility layer always renders ontop of all other layers unless there is a layermask present
+
+
+`const managerExp = new ExpressionUiManeger(manager);`
+
+creates an expression ui maneger, this object handles 3d gui events
+
+`const rootCube = new OperatorCube(managerExp, new Vector3(0, 0, 0), "start");`
+
+creates the rootcube wich is the start of the created expression
