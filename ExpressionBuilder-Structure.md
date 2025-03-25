@@ -5,3 +5,8 @@ graph TD;
     UISingleTon-->ExpresionDisplay;
     UISingleTon-->Dirpanels2d;
 ```
+
+
+link naar expressionbuilder
+
+# UiSingleton[UI Singleton](https://github.com/MarcoDeGeweldige/VAPE-3D/blob/main/src/KubesContext/UIFunctions.tsx)
